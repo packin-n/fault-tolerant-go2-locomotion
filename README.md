@@ -19,7 +19,7 @@ Right: rear-right calf motor dead, 5 kg load, stairs on a terrain tile not used 
 - **Teacher → student distillation** into a GRU policy on the same 45 onboard readings raises rough-terrain arrival from 0.36 to 0.57.
 - Observation-history ablation (6 conditions × 3 seeds): fault-randomized training doubles post-fault velocity tracking (0.72 vs 0.36); frame history gives no measurable gain.
 
-📄 [Project report (PDF)](docs/report.pdf) · 🎬 [Full video](../../releases) · built on
+📄 [Project report (PDF)](docs/report.pdf) · 🎬 [Full video (3.5 min)](docs/media/project_video.mp4) · built on
 [iit-DLSLab/fault-locomotion-isaaclab](https://github.com/iit-DLSLab/fault-locomotion-isaaclab) and
 [rsl_rl](https://github.com/leggedrobotics/rsl_rl) (see [`source/THIRD_PARTY.md`](source/THIRD_PARTY.md)).
 
