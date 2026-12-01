@@ -1,0 +1,18 @@
+# Conda environment that trains the agent in Isaac Lab (NVIDIA GPU, Linux). Create it with setup_training.sh, which also
+# installs Isaac Lab and the exact package versions of requirements_training_lock.txt.
+# The CPU demo and the unit tests use environment.yml instead.
+name: me5418train
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11.13
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu128
+      - --extra-index-url https://pypi.nvidia.com
+      - torch==2.7.0+cu128
+      - torchvision==0.22.0+cu128
+      - isaacsim[all,extscache]==5.1.0
+      - cmake
+      - setuptools<70

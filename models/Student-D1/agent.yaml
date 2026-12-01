@@ -1,0 +1,48 @@
+seed: 0
+device: cuda:0
+num_steps_per_env: 24
+max_iterations: 3000
+empirical_normalization: null
+obs_groups:
+  policy:
+  - policy
+  teacher:
+  - teacher
+clip_actions: null
+save_interval: 100
+experiment_name: me5418_corridor
+run_name: Rough-Distill_s0
+logger: tensorboard
+neptune_project: isaaclab
+wandb_project: isaaclab
+resume: false
+load_run: 2026-11-13_02-55-19_Rough-L10-Teacher_s0
+load_checkpoint: model_9999.pt
+class_name: DistillationRunner
+policy:
+  class_name: StudentTeacherRecurrent
+  init_noise_std: 0.1
+  noise_std_type: scalar
+  student_obs_normalization: true
+  teacher_obs_normalization: false
+  student_hidden_dims:
+  - 128
+  - 128
+  - 128
+  teacher_hidden_dims:
+  - 128
+  - 128
+  - 128
+  activation: elu
+  rnn_type: gru
+  rnn_hidden_dim: 256
+  rnn_num_layers: 1
+  teacher_recurrent: false
+algorithm:
+  class_name: Distillation
+  num_learning_epochs: 5
+  learning_rate: 0.001
+  gradient_length: 12
+  max_grad_norm: 1.0
+  optimizer: adam
+  loss_type: mse

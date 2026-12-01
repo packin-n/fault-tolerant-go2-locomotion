@@ -1,0 +1,13 @@
+# CPU environment for the validation (validate.py) and the unit tests in tests/. No GPU or Isaac Sim needed.
+# Training in Isaac Lab uses environment_training.yml through setup_training.sh, see README.md.
+name: me5418final
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.11.13
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cpu
+      - torch==2.7.0
+      - numpy==1.26.0

@@ -1,0 +1,33 @@
+policy: Rough-L10-C1 (3600 episodes)
+healthy (144 ep): arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 41.9 s, final distance 0.22 m
+    0kg  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 40.8 s, final distance 0.22 m
+    5kg  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 41.9 s, final distance 0.23 m
+    8kg  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 42.9 s, final distance 0.22 m
+alpha=0 (864 ep): arrived 0.85  fell walking 0.10  fell lying 0.09 | arrival time 44.7 s, final distance 1.25 m
+    hip  : arrived 0.83  fell walking 0.08  fell lying 0.08 | arrival time 44.7 s, final distance 1.46 m
+    thigh: arrived 0.75  fell walking 0.22  fell lying 0.06 | arrival time 43.2 s, final distance 1.87 m
+    calf : arrived 0.98  fell walking 0.00  fell lying 0.14 | arrival time 45.9 s, final distance 0.41 m
+    0kg  : arrived 0.88  fell walking 0.08  fell lying 0.07 | arrival time 44.2 s, final distance 1.05 m
+    5kg  : arrived 0.88  fell walking 0.08  fell lying 0.09 | arrival time 44.7 s, final distance 0.99 m
+    8kg  : arrived 0.80  fell walking 0.14  fell lying 0.11 | arrival time 45.4 s, final distance 1.71 m
+alpha=0.05 (864 ep): arrived 0.98  fell walking 0.01  fell lying 0.06 | arrival time 45.0 s, final distance 0.42 m
+    hip  : arrived 0.97  fell walking 0.01  fell lying 0.05 | arrival time 42.6 s, final distance 0.48 m
+    thigh: arrived 0.98  fell walking 0.00  fell lying 0.02 | arrival time 47.1 s, final distance 0.37 m
+    calf : arrived 0.98  fell walking 0.01  fell lying 0.12 | arrival time 45.4 s, final distance 0.42 m
+    0kg  : arrived 0.96  fell walking 0.02  fell lying 0.07 | arrival time 44.7 s, final distance 0.57 m
+    5kg  : arrived 0.98  fell walking 0.00  fell lying 0.07 | arrival time 45.1 s, final distance 0.39 m
+    8kg  : arrived 0.99  fell walking 0.00  fell lying 0.06 | arrival time 45.3 s, final distance 0.31 m
+alpha=0.3 (864 ep): arrived 0.99  fell walking 0.00  fell lying 0.02 | arrival time 43.8 s, final distance 0.27 m
+    hip  : arrived 0.99  fell walking 0.00  fell lying 0.00 | arrival time 41.5 s, final distance 0.28 m
+    thigh: arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 46.0 s, final distance 0.27 m
+    calf : arrived 0.99  fell walking 0.00  fell lying 0.05 | arrival time 43.8 s, final distance 0.28 m
+    0kg  : arrived 0.99  fell walking 0.00  fell lying 0.00 | arrival time 42.5 s, final distance 0.28 m
+    5kg  : arrived 1.00  fell walking 0.00  fell lying 0.02 | arrival time 43.9 s, final distance 0.25 m
+    8kg  : arrived 0.99  fell walking 0.00  fell lying 0.02 | arrival time 44.9 s, final distance 0.29 m
+alpha=0.6 (864 ep): arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 42.7 s, final distance 0.25 m
+    hip  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 42.0 s, final distance 0.22 m
+    thigh: arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 43.4 s, final distance 0.23 m
+    calf : arrived 0.99  fell walking 0.00  fell lying 0.00 | arrival time 42.8 s, final distance 0.29 m
+    0kg  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 41.5 s, final distance 0.22 m
+    5kg  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 42.7 s, final distance 0.26 m
+    8kg  : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 43.8 s, final distance 0.26 m

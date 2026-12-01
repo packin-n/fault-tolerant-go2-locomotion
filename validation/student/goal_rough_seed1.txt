@@ -1,0 +1,12 @@
+policy: Student-D1 (2340 episodes, simulated 87 s)
+healthy (180 ep): arrived 0.96  fell walking 0.01  fell lying 0.17 | arrival time 46.6 s, final distance 0.44 m
+    0kg  : arrived 0.95  fell walking 0.02  fell lying 0.05 | arrival time 45.7 s, final distance 0.43 m
+    5kg  : arrived 0.98  fell walking 0.00  fell lying 0.13 | arrival time 46.7 s, final distance 0.46 m
+    8kg  : arrived 0.95  fell walking 0.02  fell lying 0.32 | arrival time 47.4 s, final distance 0.43 m
+alpha=0 (2160 ep): arrived 0.57  fell walking 0.28  fell lying 0.29 | arrival time 47.4 s, final distance 3.18 m
+    hip  : arrived 0.43  fell walking 0.42  fell lying 0.26 | arrival time 51.4 s, final distance 3.97 m
+    thigh: arrived 0.78  fell walking 0.10  fell lying 0.30 | arrival time 44.5 s, final distance 1.80 m
+    calf : arrived 0.48  fell walking 0.32  fell lying 0.31 | arrival time 48.5 s, final distance 3.76 m
+    0kg  : arrived 0.62  fell walking 0.21  fell lying 0.17 | arrival time 47.9 s, final distance 2.65 m
+    5kg  : arrived 0.57  fell walking 0.30  fell lying 0.29 | arrival time 47.0 s, final distance 3.17 m
+    8kg  : arrived 0.51  fell walking 0.33  fell lying 0.40 | arrival time 47.3 s, final distance 3.72 m

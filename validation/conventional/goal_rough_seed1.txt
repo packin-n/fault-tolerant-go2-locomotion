@@ -1,0 +1,12 @@
+policy: Conventional (2340 episodes)
+healthy (180 ep): arrived 0.09  fell walking 0.46  fell lying 0.26 | arrival time 30.8 s, final distance 11.07 m
+    0kg  : arrived 0.17  fell walking 0.35  fell lying 0.27 | arrival time 30.6 s, final distance 8.80 m
+    5kg  : arrived 0.10  fell walking 0.50  fell lying 0.25 | arrival time 31.3 s, final distance 11.46 m
+    8kg  : arrived 0.02  fell walking 0.53  fell lying 0.25 | arrival time 29.6 s, final distance 12.96 m
+alpha=0 (2160 ep): arrived 0.01  fell walking 0.61  fell lying 0.24 | arrival time 40.0 s, final distance 11.93 m
+    hip  : arrived 0.00  fell walking 0.68  fell lying 0.20 | arrival time nan s, final distance 11.90 m
+    thigh: arrived 0.01  fell walking 0.68  fell lying 0.14 | arrival time 29.7 s, final distance 12.89 m
+    calf : arrived 0.01  fell walking 0.48  fell lying 0.38 | arrival time 45.7 s, final distance 11.00 m
+    0kg  : arrived 0.01  fell walking 0.60  fell lying 0.29 | arrival time 39.6 s, final distance 10.71 m
+    5kg  : arrived 0.01  fell walking 0.64  fell lying 0.23 | arrival time 38.3 s, final distance 11.63 m
+    8kg  : arrived 0.00  fell walking 0.59  fell lying 0.20 | arrival time 51.8 s, final distance 13.45 m

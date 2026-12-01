@@ -1,0 +1,10 @@
+policy: Rough-L10-C1 (672 episodes)
+healthy (96 ep): arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 44.4 s, final distance 0.23 m
+    10kg : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 44.1 s, final distance 0.23 m
+    12kg : arrived 1.00  fell walking 0.00  fell lying 0.00 | arrival time 44.7 s, final distance 0.23 m
+alpha=0 (576 ep): arrived 0.80  fell walking 0.15  fell lying 0.10 | arrival time 46.3 s, final distance 1.84 m
+    hip  : arrived 0.82  fell walking 0.09  fell lying 0.08 | arrival time 45.6 s, final distance 1.68 m
+    thigh: arrived 0.61  fell walking 0.34  fell lying 0.07 | arrival time 45.1 s, final distance 3.40 m
+    calf : arrived 0.97  fell walking 0.01  fell lying 0.15 | arrival time 47.6 s, final distance 0.43 m
+    10kg : arrived 0.81  fell walking 0.14  fell lying 0.11 | arrival time 45.5 s, final distance 1.73 m
+    12kg : arrived 0.80  fell walking 0.15  fell lying 0.10 | arrival time 47.1 s, final distance 1.94 m
